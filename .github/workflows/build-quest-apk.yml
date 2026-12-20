@@ -17,7 +17,7 @@ jobs:
       - name: Export Quest APK
         run: |
           mkdir -p build
-          godot --headless --verbose --path . --export-release "Android" build/HANDHOP-VR.apk
+          godot --headless --verbose --path . --export-debug "Android" build/HANDHOP-VR.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
